@@ -1,0 +1,6 @@
+{
+  "appId": "com.tujuego.app",
+  "appName": "Mi Juego",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
